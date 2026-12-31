@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Al Nabeel Used Cars | Vans, Pickups & Everyday Cars | Souq Al Haraj, Sharjah</title>
+<meta name="description" content="Al Nabeel Used Cars Exhb., Showroom 304, Phase 2, Souq Al Haraj, Sharjah. Fair-priced Toyota Hiace and Nissan Urvan vans, chillers, pickups and everyday cars. Call +971 55 855 4411.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Tajawal:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0F5A66; --teal-2:#0B4650; --glass:#5CC6CF; --glass-pale:#E2F4F5;
+  --tag:#FFD84A; --tag-ink:#2A2200;
+  --paper:#F4F7F7; --white:#fff; --ink:#132326; --mute:#5B6E72; --line:#DCE5E6;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Barlow",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--tag);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",sans-serif;line-height:1.02;letter-spacing:-.005em}
+h2{font-size:clamp(2.1rem,4.4vw,3.3rem);font-weight:800}
+.lede{color:var(--mute);font-size:1.08rem;max-width:58ch}
+.ph{background:linear-gradient(135deg,#CFE9EB,#9FD3D8)}
+.ar{font-family:"Tajawal",sans-serif;direction:rtl}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:1rem;line-height:1.15;padding:15px 22px;border-radius:12px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s;text-align:center}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-tag{background:var(--tag);color:var(--tag-ink)}
+.btn-tag:hover{background:#FFE277}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-2)}
+.btn-line{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-line:hover{border-color:var(--teal)}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#1EBE59}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+
+/* header */
+.strip{background:var(--teal-2);color:#D7EEF0;font-size:.88rem;font-weight:600}
+.strip .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
+.strip a{color:#fff;text-decoration:none}
+.st{display:inline-flex;gap:8px;align-items:center}
+.dot{width:9px;height:9px;border-radius:50%;background:#8FB3B8}
+.dot.on{background:#5EF0A0;box-shadow:0 0 0 3px rgba(94,240,160,.25)}
+header.nav{position:sticky;top:0;z-index:50;background:var(--teal);color:#fff;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:12px;background:linear-gradient(160deg,#7FD6DD,#3FAAB5);display:grid;place-items:center;font:800 1.45rem/1 "Tajawal",sans-serif;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.logo b{display:block;font:800 1.45rem/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}
+.logo small{display:block;font-size:.78rem;opacity:.8;margin-top:3px}
+.menu{display:flex;gap:2px;list-style:none}
+.menu a{display:block;padding:10px 14px;border-radius:9px;text-decoration:none;font-weight:600;font-size:.97rem;color:#CFE8EA}
+.menu a:hover{color:#fff}
+.menu a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.burger svg{width:28px;height:28px}
+
+/* hero */
+.hero{background:var(--teal);color:#fff;padding:56px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-10%;top:-30%;width:70%;height:160%;background:linear-gradient(115deg,rgba(92,198,207,0) 30%,rgba(92,198,207,.22) 31%,rgba(92,198,207,.08) 60%,rgba(92,198,207,0) 61%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:end;position:relative}
+.hero .eyebrow{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:14px;color:#BFE3E6}
+.hero .eyebrow .ar{font-size:1.25rem;color:#fff}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);font-weight:800;text-transform:uppercase;margin-bottom:20px}
+.hero h1 span{color:var(--tag)}
+.hero p{color:#D2ECEE;max-width:48ch;font-size:1.12rem;margin-bottom:28px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-copy{padding-bottom:64px}
+.hero-photo{position:relative;align-self:stretch;min-height:440px}
+.hero-photo .frame{position:absolute;inset:0 0 0 0;border-radius:22px 22px 0 0;overflow:hidden;background:linear-gradient(160deg,#5CC6CF,#0B4650)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:30% 30%}
+.sticker{position:absolute;left:-26px;bottom:44px;background:var(--tag);color:var(--tag-ink);padding:14px 20px 16px;border-radius:10px;transform:rotate(-4deg);box-shadow:0 18px 34px -16px rgba(0,0,0,.55);font-family:"Barlow Condensed",sans-serif;line-height:1}
+.sticker small{display:block;font:700 .82rem "Barlow",sans-serif;margin-bottom:4px}
+.sticker b{font-size:2.4rem;font-weight:800}
+.reveal{opacity:0;transform:translateY(16px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.r2{animation-delay:.12s}.r3{animation-delay:.24s}
+.stick-in{animation:slap .6s .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes slap{from{opacity:0;transform:rotate(-14deg) scale(1.25)}to{opacity:1;transform:rotate(-4deg) scale(1)}}
+
+/* budget bar */
+.budget{background:#fff;border-bottom:1px solid var(--line)}
+.budget .wrap{display:flex;align-items:center;gap:18px;padding:22px 0;flex-wrap:wrap}
+.budget b{font-family:"Barlow Condensed",sans-serif;font-size:1.4rem;font-weight:800}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;border:2px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink);background:var(--paper)}
+.chip:hover{border-color:var(--teal)}
+.chip span{font-size:.82rem;color:var(--mute);font-weight:600}
+
+section.sec{padding:90px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.head h2{max-width:18ch}
+.more{font-weight:700;color:var(--teal);text-decoration:none;border-bottom:2px solid var(--glass)}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3.2;display:flex;align-items:flex-end;color:#fff;text-decoration:none;isolation:isolate}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,70,80,0) 30%,rgba(11,70,80,.92))}
+.cat div{padding:18px 20px}
+.cat h3{font-size:1.7rem;font-weight:800}
+.cat span{font-size:.92rem;opacity:.88}
+
+/* cards */
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.car{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.car:hover{border-color:var(--glass)}
+.car-img{position:relative;aspect-ratio:4/3;overflow:hidden}
+.car-img img{width:100%;height:100%;object-fit:cover}
+.car .sticker-s{position:absolute;right:12px;bottom:12px;background:var(--tag);color:var(--tag-ink);border-radius:8px;padding:7px 12px 8px;transform:rotate(-3deg);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.45rem;line-height:1;box-shadow:0 10px 20px -10px rgba(0,0,0,.5)}
+.car .sticker-s small{font:700 .7rem "Barlow",sans-serif;margin-right:4px}
+.badge{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--teal);font-size:.76rem;font-weight:700;padding:5px 10px;border-radius:7px}
+.badge.stock{background:rgba(19,35,38,.75);color:#fff}
+.car-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.car-body h3{font-size:1.45rem;font-weight:700}
+.car-body h3 small{display:block;font:500 .9rem "Barlow",sans-serif;color:var(--mute);margin-top:4px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.meta span{font-size:.82rem;font-weight:700;color:var(--teal);background:var(--glass-pale);padding:5px 10px;border-radius:7px}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:20px}
+.rating{background:var(--teal);color:#fff;border-radius:18px;padding:28px}
+.rating b{display:block;font:800 4rem/1 "Barlow Condensed",sans-serif}
+.stars{color:var(--tag);letter-spacing:2px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.rev blockquote{font-size:1.2rem;font-weight:600;line-height:1.4}
+.rev cite{font-style:normal;font-weight:700;color:var(--mute);font-size:.92rem;margin-top:auto}
+
+/* one-stop */
+.onestop{background:var(--teal-2);color:#fff}
+.onestop .lede{color:#BFE3E6}
+.os-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.os{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px}
+.os svg{width:30px;height:30px;color:var(--tag);margin-bottom:14px}
+.os h3{font-size:1.45rem;font-weight:700;margin-bottom:6px}
+.os p{color:#C6E4E7;font-size:.96rem}
+
+/* page head */
+.phead{background:var(--teal);color:#fff;padding:54px 0 46px}
+.phead h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800;text-transform:uppercase;margin-bottom:10px}
+.phead .lede{color:#CFE8EA}
+.crumb{font-size:.88rem;color:#A9D6DA;margin-bottom:12px}
+.crumb a{color:#A9D6DA}
+
+/* inventory */
+.inv-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:20px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{border:2px solid var(--line);background:#fff;border-radius:10px;padding:9px 15px;font-weight:700;cursor:pointer;color:var(--mute)}
+.seg button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.inv-tools{display:flex;gap:10px;flex-wrap:wrap}
+.inv-tools input,.inv-tools select{border:2px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;font-weight:600}
+.inv-tools input:focus,.inv-tools select:focus{outline:none;border-color:var(--teal)}
+.count{font-weight:700;margin-bottom:16px;color:var(--mute)}
+.empty{grid-column:1/-1;background:#fff;border:2px dashed var(--line);border-radius:18px;padding:40px;text-align:center}
+.empty p{color:var(--mute);margin:6px 0 18px}
+
+/* detail */
+.detail{display:grid;grid-template-columns:1.3fr .9fr;gap:34px;align-items:start}
+.detail>*{min-width:0}
+.gmain{border-radius:18px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.gmain img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.thumbs button{width:104px;aspect-ratio:4/3;border-radius:10px;overflow:hidden;border:3px solid transparent;padding:0;cursor:pointer;background:var(--glass-pale)}
+.thumbs button[aria-pressed="true"]{border-color:var(--teal)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.box h1{font-size:2.3rem;font-weight:800}
+.box .sub{color:var(--mute);margin:4px 0 18px}
+.bigtag{display:inline-block;background:var(--tag);color:var(--tag-ink);border-radius:10px;padding:10px 18px 12px;transform:rotate(-2deg);font:800 2.6rem/1 "Barlow Condensed",sans-serif;margin-bottom:8px}
+.bigtag small{font:700 .9rem "Barlow",sans-serif;margin-right:6px}
+.stack{display:grid;gap:10px;margin-top:18px}
+.side{display:grid;gap:16px;position:sticky;top:96px}
+.specs{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.specs h3{font-size:1.5rem;padding:16px 22px;border-bottom:1px solid var(--line)}
+.specs dl{display:grid;grid-template-columns:1fr 1fr}
+.specs dl div{display:flex;justify-content:space-between;gap:10px;padding:12px 22px;border-bottom:1px solid var(--line)}
+.specs dl div:nth-child(odd){border-right:1px solid var(--line)}
+.specs dt{color:var(--mute)}
+.specs dd{font-weight:700;text-align:right}
+.specs p{padding:16px 22px;color:var(--mute)}
+.note{font-size:.84rem;color:var(--mute);margin-top:10px}
+.calc label{display:flex;justify-content:space-between;font-weight:700;font-size:.92rem;margin:14px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--teal)}
+.calc select{width:100%;border:2px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper)}
+.mo{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.mo b{font:800 2rem "Barlow Condensed",sans-serif}
+
+/* business */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.two>*{min-width:0}
+.two .pic{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
+.two .pic img{width:100%;height:100%;object-fit:cover}
+.ticks{list-style:none;display:grid;gap:12px;margin:20px 0 28px}
+.ticks li{display:flex;gap:12px}
+.ticks li::before{content:"";flex:none;width:24px;height:24px;border-radius:7px;margin-top:1px;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD84A' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/15px no-repeat}
+
+/* forms */
+.form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+.form h2{font-size:2rem}
+.form > p{color:var(--mute);margin:4px 0 22px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.full{grid-column:1/-1}
+.f label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.f input,.f select,.f textarea{width:100%;border:2px solid var(--line);border-radius:11px;padding:12px 13px;background:var(--paper);color:var(--ink)}
+.f textarea{min-height:100px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+.form .btn{width:100%;margin-top:18px}
+.msg{min-height:1.4em;margin-top:10px;font-weight:600;font-size:.92rem;color:#157F48}
+.msg.err{color:#B42318}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.contact>*{min-width:0}
+.lines{display:grid;gap:12px}
+.lines a,.lines div.l{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 18px;text-decoration:none}
+.lines a:hover{border-color:var(--teal)}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--glass-pale);color:var(--teal);display:grid;place-items:center;flex:none}
+.ic svg{width:22px;height:22px}
+.lines small{display:block;color:var(--mute);font-size:.84rem}
+.hours{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
+.hours div{display:flex;justify-content:space-between;gap:10px;padding:11px 18px;border-bottom:1px solid var(--line);font-size:.96rem}
+.hours div:last-child{border-bottom:0}
+.hours .today{background:#FFF7D1;font-weight:700}
+.findus{position:relative;border-radius:18px;overflow:hidden;min-height:360px;display:flex;align-items:flex-end;color:#fff;background:var(--teal-2)}
+.findus img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.findus::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,70,80,.05),rgba(11,70,80,.92) 72%)}
+.findus .in{position:relative;z-index:2;padding:26px}
+.findus h3{font-size:1.9rem;font-weight:800;margin-bottom:4px}
+.findus ol{margin:12px 0 18px 20px;color:#DDF1F2}
+.findus li{margin-bottom:4px}
+
+/* footer */
+footer{background:var(--teal-2);color:#BFE3E6;padding:56px 0 26px;font-size:.95rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h4{color:#fff;font:700 1.25rem "Barlow Condensed",sans-serif;margin-bottom:10px}
+footer ul{list-style:none;display:grid;gap:7px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.fb{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:20px;font-size:.85rem}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px}
+
+@media (max-width:1040px){
+  .hero-grid,.detail,.two,.contact{grid-template-columns:1fr}
+  .hero-photo{min-height:360px}
+  .sticker{left:16px}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .cars{grid-template-columns:repeat(2,1fr)}
+  .revs{grid-template-columns:1fr 1fr}.rating{grid-column:1/-1}
+  .os-grid{grid-template-columns:repeat(2,1fr)}
+  .side{position:static}
+  .fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:840px){
+  .menu{display:none}
+  .burger{display:block}
+  header.nav.open .menu{display:flex;flex-direction:column;position:absolute;top:78px;left:0;right:0;background:var(--teal);padding:8px 16px 16px;box-shadow:0 20px 30px -20px rgba(0,0,0,.4)}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  section.sec{padding:66px 0}
+  .cars,.revs,.os-grid,.g2,.fg,.cats{grid-template-columns:1fr}
+  .cat{aspect-ratio:16/9}
+  .specs dl{grid-template-columns:1fr}
+  .specs dl div:nth-child(odd){border-right:0}
+  .hero-photo{min-height:280px}
+  .form{padding:22px}
+  .strip .wrap{justify-content:center;text-align:center}
+  .thumbs button{width:80px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,.stick-in{animation:none;opacity:1;transform:none}
+  .sticker{transform:rotate(-4deg)}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <span class="st"><i class="dot" id="dot"></i><span id="openTxt">Showroom 304, Phase 2, Souq Al Haraj, Sharjah</span></span>
+  <span>Call or WhatsApp <a href="tel:+971558554411">+971 55 855 4411</a></span>
+</div></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="Al Nabeel Used Cars home">
+      <span class="logo-mark" aria-hidden="true">ن</span>
+      <span><b>AL NABEEL</b><small>Used Cars Exhb. <span class="ar" lang="ar">معرض النبيل</span></small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#/" data-r="home">Home</a></li>
+      <li><a href="#/cars" data-r="cars">Cars & vans</a></li>
+      <li><a href="#/business" data-r="business">For businesses</a></li>
+      <li><a href="#/sell" data-r="sell">Sell your car</a></li>
+      <li><a href="#/contact" data-r="contact">Find us</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="#/" style="color:#fff"><span class="logo-mark" aria-hidden="true">ن</span><span><b>AL NABEEL</b><small>Used Cars Exhb.</small></span></a>
+        <p style="margin-top:14px;max-width:34ch">Fair-priced vans, pickups and everyday cars at Souq Al Haraj, Sharjah.</p></div>
+      <div><h4>Browse</h4><ul><li><a href="#/cars?cat=Vans">Vans & chillers</a></li><li><a href="#/cars?cat=Pickups">Pickups</a></li><li><a href="#/cars?cat=Cars">Sedans & hatchbacks</a></li><li><a href="#/cars?cat=SUVs">SUVs</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#/business">Vans for businesses</a></li><li><a href="#/sell">Sell or trade in</a></li><li><a href="#/contact">Directions</a></li></ul></div>
+      <div><h4>Visit</h4><ul><li>Showroom 304, Phase 2</li><li>Souq Al Haraj, Al Ruqa Al Hamra, Sharjah</li><li><a href="tel:+971558554411">+971 55 855 4411</a></li></ul></div>
+    </div>
+    <div class="fb"><span>© <span id="yr"></span> Al Nabeel Used Cars Exhb. All rights reserved.</span><span>Open every day. Morning and evening hours.</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/971558554411?text=Hello%20Al%20Nabeel%2C%20I%27m%20interested%20in%20one%20of%20your%20cars." target="_blank" rel="noopener" aria-label="Chat with Al Nabeel on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+var PHONE="+971558554411", WA="971558554411";
+var SIGN="https://lh3.googleusercontent.com/grass-cs/AL4_8WgjF6tGzN8cCJwdKxNZXR_3P8hrOEsekf1L6vFqPc7a4gPF44ONdDpJsERWj2g-W-9hW3mpqPPb-FqpMMVE-OMxosIj2Rwk0vjvKUvqMw-dHPDmElVXsZbw5QFse4XN8AhB0bDOeA";
+var D=function(path,big){ return "https://dbz-images.dubizzle.com/images/2026/"+path+"?impolicy="+(big?"dpv":"lpv"); };
+var U=function(id,w){ return "https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+(w||1000)+"&q=80"; };
+
+/* Stock taken from Al Nabeel's current Dubizzle listings (Dec 2026). own:true = their real photos. */
+var CARS=[
+ {id:"urvan-chiller-2023",make:"Nissan",model:"Urvan NV350 Chiller",year:2023,km:140000,price:55000,cat:"Vans",trans:"Automatic",own:true,
+  imgs:["11/29/4f5fae129ce64b21bd10d78451fda321-.webp","11/29/c0b8b21f99da41c0b62ba62069712fcc-.webp","11/29/cd7f05079e434bc2a4556041db205533-.webp","11/29/436e51d4735a41ad8d725f5759c6490e-.webp"],
+  desc:"Refrigerated panel van with an automatic gearbox, ready for food, flower and pharmacy delivery work."},
+ {id:"hiace-gl-2021",make:"Toyota",model:"Hiace GL",year:2021,km:185000,price:67000,cat:"Vans",own:true,
+  imgs:["11/29/d45b28663afd448a84658cc8ae7a1ee0-.webp","11/29/9b4ec91bfa9d41fe8ace4c3fe5e94c7e-.webp","11/29/1c0665449f5240799fe9b4561e0a0650-.webp","11/29/c4749c4c3d8c476c98f736fe16d961ee-.webp"],
+  desc:"The UAE's favourite work van. Clean GCC Hiace GL, ready for cargo or conversion."},
+ {id:"hiace-chiller-2016",make:"Toyota",model:"Hiace GLS Chiller",year:2016,km:296000,price:42000,cat:"Vans",own:true,
+  imgs:["10/29/5a4eb435a9494c2bba7e54e3aac7a7a2-.webp","10/29/dde532f45b114d60a1c1d8bf7e9e75c6-.webp","10/29/d044d58d96b6418ab175146a22551ccf-.webp","10/29/9880d2034b54423292416536169a40e2-.webp"],
+  desc:"Budget-friendly Hiace with a chiller box, a low-cost way to start a cold-delivery business."},
+ {id:"hiace-gl-2018",make:"Toyota",model:"Hiace GL",year:2018,km:210000,price:44000,cat:"Vans",own:true,
+  imgs:["10/27/0bb383fb92e841e48daf5a0316a4eefd-.jpg","10/27/516c747b8b69438dac6e329cfc539809-.jpg","10/27/c745799aa805486f90439488c64c2a21-.jpg","10/27/57588f6b08fa46ba8ba014da8e752279-.jpg"],
+  desc:"Reliable GCC Hiace GL panel van at a sensible price."},
+ {id:"creta-gl-2022",make:"Hyundai",model:"Creta GL",year:2022,km:92000,price:38000,cat:"SUVs",own:true,
+  imgs:["12/26/c5fe68cc95054ff597b642e3350119ff-.jpg","12/26/7294e1c9b3e24b199da61887ea94d2ae-.jpg","12/26/efdf505fd739464991d6f9206e418137-.jpg","12/26/7be4afacc12643c19020276f8debe687-.jpg"],
+  desc:"Well-maintained compact SUV, economical on fuel and easy to park."},
+ {id:"hilux-dc-gl-2021",make:"Toyota",model:"Hilux Double Cab GL",year:2021,km:112000,price:75000,cat:"Pickups",
+  img:U("photo-1628464682320-6a9ae020cb2b"), desc:"Double-cab Hilux GL in GCC specs, a dependable work pickup."},
+ {id:"camry-se-2022",make:"Toyota",model:"Camry SE",year:2022,km:185000,price:67500,cat:"Cars",
+  img:U("photo-1621007947382-bb3c3994e3fb"), desc:"Comfortable family sedan with GCC specs."},
+ {id:"altima-sv-2023",make:"Nissan",model:"Altima SV",year:2023,km:90000,price:59000,cat:"Cars",
+  img:U("photo-1623869675781-80aa31012a5a"), desc:"Late-model Altima SV with low kilometres for its age."},
+ {id:"expert-l3-2022",make:"Peugeot",model:"Expert L3 Van",year:2022,km:231000,price:29000,cat:"Vans",
+  img:U("photo-1768400554801-2002b63e0591"), desc:"Long-wheelbase European panel van at a very low price."},
+ {id:"attrage-glx-2022",make:"Mitsubishi",model:"Attrage GLX",year:2022,km:115000,price:18000,cat:"Cars",
+  img:U("photo-1692970056104-6487775297e8"), desc:"One of the most economical cars to run in the UAE, ideal for daily commuting."}
+];
+CARS.forEach(function(c){ c.gallery = c.own ? c.imgs.map(function(p){return D(p,true);}) : [c.img.replace("w=1000","w=1400")]; c.thumb = c.own ? D(c.imgs[0]) : c.img.replace("w=1000","w=700"); });
+
+var n=function(x){return x.toLocaleString("en-US");};
+var wa=function(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);};
+var name=function(c){return c.year+" "+c.make+" "+c.model;};
+var img=function(src,alt){return '<img src="'+src+'" alt="'+alt+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'">';};
+var ICO={
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>',
+ phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>',
+ shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+ bank:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/></svg>',
+ swap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg>'
+};
+
+function card(c){
+  var meta=[n(c.km)+" km","GCC specs"]; if(c.trans) meta.push(c.trans);
+  return '<a class="car" href="#/car/'+c.id+'"><div class="car-img ph">'+img(c.thumb,name(c))+
+    '<span class="badge'+(c.own?'':' stock')+'">'+(c.own?'Actual photos':'Photo for illustration')+'</span>'+
+    '<span class="sticker-s"><small>AED</small>'+n(c.price)+'</span></div>'+
+    '<div class="car-body"><h3>'+c.make+' '+c.model+'<small>'+c.year+' model</small></h3><div class="meta">'+meta.map(function(m){return '<span>'+m+'</span>';}).join("")+'</div></div></a>';
+}
+function head(t,crumb,lede){return '<section class="phead"><div class="wrap"><div class="crumb"><a href="#/">Home</a> / '+crumb+'</div><h1>'+t+'</h1>'+(lede?'<p class="lede">'+lede+'</p>':'')+'</div></section>';}
+function cta(){return '<section class="sec" style="background:var(--tag);padding:52px 0"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap"><h2 style="max-width:20ch;color:var(--tag-ink)">Found one you like? Ask us before it\'s gone.</h2><div class="hero-ctas"><a class="btn btn-teal" href="tel:'+PHONE+'">'+ICO.phone+'Call +971 55 855 4411</a><a class="btn btn-wa" href="'+wa("Hello Al Nabeel, I'd like to ask about a car.")+'" target="_blank" rel="noopener">'+ICO.wa+'WhatsApp</a></div></div></section>';}
+var cheapest=Math.min.apply(null,CARS.map(function(c){return c.price;}));
+var countCat=function(k){return CARS.filter(function(c){return c.cat===k;}).length;};
+
+var P={};
+P.home=function(){
+  return '<section class="hero" aria-labelledby="h1"><div class="wrap hero-grid">'+
+   '<div class="hero-copy"><div class="eyebrow reveal"><span class="ar" lang="ar">معرض النبيل للسيارات المستعملة</span><span>Souq Al Haraj, Sharjah</span></div>'+
+   '<h1 id="h1" class="reveal r2">Vans, pickups and <span>everyday cars</span> at honest prices</h1>'+
+   '<p class="reveal r3">From Toyota Hiace and Nissan Urvan chillers to fuel-saving sedans, every vehicle at Showroom 304 is GCC-spec and priced for people who need a car that works.</p>'+
+   '<div class="hero-ctas reveal r3"><a class="btn btn-tag" href="#/cars">See all '+CARS.length+' vehicles</a><a class="btn btn-ghost" href="'+wa("Hello Al Nabeel, I'm looking for a vehicle. My budget is AED ")+'" target="_blank" rel="noopener">'+ICO.wa+'Tell us your budget</a></div></div>'+
+   '<div class="hero-photo"><div class="frame">'+img(SIGN+"=w1600-k-no","Al Nabeel Used Cars sign at Showroom 304, Souq Al Haraj, with vans parked outside")+'</div>'+
+   '<div class="sticker stick-in"><small>Prices from</small><b>AED '+n(cheapest)+'</b></div></div>'+
+  '</div></section>'+
+  '<div class="budget"><div class="wrap"><b>Shop by budget</b><div class="chips">'+
+   [[0,25000,"Under AED 25k"],[25000,50000,"AED 25k–50k"],[50000,70000,"AED 50k–70k"],[70000,1e9,"AED 70k+"]].map(function(b){var k=CARS.filter(function(c){return c.price>=b[0]&&c.price<b[1];}).length;return '<a class="chip" href="#/cars?min='+b[0]+'&max='+b[1]+'">'+b[2]+'<span>'+k+'</span></a>';}).join("")+
+  '</div></div></div>'+
+  '<section class="sec"><div class="wrap"><div class="head"><h2>What are you looking for?</h2></div><div class="cats">'+
+   [["Vans","Vans & chillers",D("11/29/d45b28663afd448a84658cc8ae7a1ee0-.webp",true)],["Pickups","Pickups",U("photo-1628464682320-6a9ae020cb2b",800)],["Cars","Sedans & hatchbacks",U("photo-1621007947382-bb3c3994e3fb",800)],["SUVs","SUVs",D("12/26/c5fe68cc95054ff597b642e3350119ff-.jpg",true)]].map(function(x){return '<a class="cat ph" href="#/cars?cat='+x[0]+'">'+img(x[2],x[1])+'<div><h3>'+x[1]+'</h3><span>'+countCat(x[0])+' in stock</span></div></a>';}).join("")+
+  '</div></div></section>'+
+  '<section class="sec" style="padding-top:0"><div class="wrap"><div class="head"><h2>Fresh at Showroom 304</h2><a class="more" href="#/cars">See all vehicles</a></div><div class="cars">'+CARS.slice(0,6).map(card).join("")+'</div></div></section>'+
+  '<section class="sec onestop"><div class="wrap"><div class="head"><h2 style="color:#fff">Buy, test and register in one trip</h2><p class="lede">Souq Al Haraj sits right behind Tasjeel Village, so inspection, registration and insurance can all be done the same day you buy.</p></div><div class="os-grid">'+
+   '<div class="os">'+ICO.shield+'<h3>GCC specs</h3><p>Every vehicle is built for UAE heat and roads.</p></div>'+
+   '<div class="os">'+ICO.doc+'<h3>Registration help</h3><p>We guide you through testing and transfer at Tasjeel next door.</p></div>'+
+   '<div class="os">'+ICO.bank+'<h3>Finance options</h3><p>Ask us about bank finance for individuals and companies.</p></div>'+
+   '<div class="os">'+ICO.swap+'<h3>Trade-ins</h3><p>Bring your old car or van and put it towards a new one.</p></div>'+
+  '</div></div></section>'+
+  '<section class="sec"><div class="wrap"><div class="revs">'+
+   '<div class="rating"><b>4.0</b><div class="stars" aria-label="4 out of 5">★★★★☆</div><p style="margin-top:10px">From customer reviews on Google</p></div>'+
+   '<div class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“An amazing place if you are looking for a used car that’s in budget.”</blockquote><cite>Anoud A., Google review</cite></div>'+
+   '<div class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Amazing experience! I highly recommend checking them out.”</blockquote><cite>Ruwa Y., Google review</cite></div>'+
+  '</div></div></section>'+cta();
+};
+
+P.cars=function(q){
+  return head("Cars & vans","Cars & vans","GCC-spec vans, pickups, sedans and SUVs at Showroom 304. Prices are firm and shown up front.")+
+  '<section class="sec" style="padding-top:36px"><div class="wrap">'+
+   '<div class="inv-top"><div class="seg" id="seg" role="group" aria-label="Category">'+["All","Vans","Pickups","Cars","SUVs"].map(function(k){var lbl={All:"All",Vans:"Vans & chillers",Pickups:"Pickups",Cars:"Sedans & hatchbacks",SUVs:"SUVs"}[k];return '<button type="button" data-k="'+k+'" aria-pressed="'+((q.cat||"All")===k)+'">'+lbl+'</button>';}).join("")+'</div>'+
+   '<div class="inv-tools"><label class="sr" for="iq" style="position:absolute;left:-9999px">Search</label><input id="iq" placeholder="Search Hiace, Camry…"><label for="ib" style="position:absolute;left:-9999px">Budget</label><select id="ib"><option value="0-1000000000">Any budget</option><option value="0-25000">Under AED 25k</option><option value="25000-50000">AED 25k–50k</option><option value="50000-70000">AED 50k–70k</option><option value="70000-1000000000">AED 70k+</option></select>'+
+   '<label for="is" style="position:absolute;left:-9999px">Sort</label><select id="is"><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">Newest first</option><option value="km">Lowest km</option></select></div></div>'+
+   '<p class="count" id="count"></p><div class="cars" id="grid"></div>'+
+  '</div></section>'+cta();
+};
+
+P.car=function(q,id){
+  var c=CARS.filter(function(x){return x.id===id;})[0];
+  if(!c) return head("Vehicle not found","Cars & vans","This vehicle may already be sold.")+'<section class="sec"><div class="wrap"><a class="btn btn-teal" href="#/cars">See all vehicles</a></div></section>';
+  var rows=[["Year",c.year],["Kilometres",n(c.km)+" km"],["Make",c.make],["Model",c.model],["Specs","GCC"],["Type",{Vans:"Van",Pickups:"Pickup",Cars:"Sedan / hatchback",SUVs:"SUV"}[c.cat]]];
+  if(c.trans) rows.push(["Gearbox",c.trans]);
+  var msg="Hello Al Nabeel, is the "+name(c)+" (AED "+n(c.price)+") still available?";
+  var sim=CARS.filter(function(x){return x.id!==c.id&&x.cat===c.cat;}).slice(0,3);
+  return '<section class="sec" style="padding-top:30px"><div class="wrap"><div class="crumb" style="color:var(--mute)"><a href="#/" style="color:var(--mute)">Home</a> / <a href="#/cars" style="color:var(--mute)">Cars & vans</a> / '+c.make+' '+c.model+'</div>'+
+   '<div class="detail"><div>'+
+     '<div class="gmain ph">'+img(c.gallery[0],name(c)).replace("<img","<img id=\"mainImg\"")+'</div>'+
+     (c.gallery.length>1?'<div class="thumbs" id="thumbs">'+c.gallery.map(function(s,i){return '<button type="button" data-src="'+s+'" aria-pressed="'+(i===0)+'" aria-label="Photo '+(i+1)+'">'+img(s.replace("dpv","lpv"),"")+'</button>';}).join("")+'</div>':'<p class="note">Photo for illustration. Ask us on WhatsApp for real photos and a video of this vehicle.</p>')+
+     '<div class="specs"><h3>Details</h3><dl>'+rows.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join("")+'</dl><p>'+c.desc+'</p></div>'+
+   '</div><aside class="side">'+
+     '<div class="box"><h1>'+c.make+' '+c.model+'</h1><p class="sub">'+c.year+' model, '+n(c.km)+' km, GCC specs</p>'+
+      '<div class="bigtag"><small>AED</small>'+n(c.price)+'</div>'+
+      '<div class="stack"><a class="btn btn-wa" href="'+wa(msg)+'" target="_blank" rel="noopener">'+ICO.wa+'Ask about this vehicle</a><a class="btn btn-teal" href="tel:'+PHONE+'">'+ICO.phone+'Call +971 55 855 4411</a><a class="btn btn-line" href="'+wa("Hello Al Nabeel, I'd like to book a viewing of the "+name(c)+" at Showroom 304.")+'" target="_blank" rel="noopener">Book a viewing</a></div></div>'+
+     '<div class="box calc"><h3 style="font-size:1.5rem">Monthly estimate</h3>'+
+      '<label for="dp">Down payment <span id="dpv"></span></label><input type="range" id="dp" min="20" max="60" step="5" value="20">'+
+      '<label for="yr">Loan period</label><select id="yr"><option value="1">1 year</option><option value="2">2 years</option><option value="3" selected>3 years</option><option value="4">4 years</option></select>'+
+      '<div class="mo"><span>About</span><b id="mo"></b></div><p class="note">Estimate at a 4% flat rate. The bank sets the final rate and approval.</p></div>'+
+   '</aside></div>'+
+   (sim.length?'<div class="head" style="margin-top:70px"><h2>Similar vehicles</h2><a class="more" href="#/cars?cat='+c.cat+'">See all</a></div><div class="cars">'+sim.map(card).join("")+'</div>':'')+
+  '</div></section>';
+};
+
+P.business=function(){
+  var vans=CARS.filter(function(c){return c.cat==="Vans";});
+  return head("Vans for businesses","For businesses","Cargo vans and chillers for delivery, catering and trade businesses, at prices that make sense for a fleet.")+
+  '<section class="sec"><div class="wrap two">'+
+   '<div class="pic ph">'+img(D("11/29/436e51d4735a41ad8d725f5759c6490e-.webp",true),"Nissan Urvan chiller van at Al Nabeel Used Cars")+'</div>'+
+   '<div><h2>Get your business moving</h2><ul class="ticks"><li>Toyota Hiace, Nissan Urvan and European panel vans in stock</li><li>Chiller vans for food, flowers and pharmacy deliveries</li><li>Buying several vehicles? Ask for a fleet price</li><li>Company purchases with a trade licence welcome</li><li>Registration and transfer done at Tasjeel, right next door</li></ul>'+
+   '<a class="btn btn-teal" href="'+wa("Hello Al Nabeel, I need vans for my business. How many / what type: ")+'" target="_blank" rel="noopener">'+ICO.wa+'Request a fleet quote</a></div>'+
+  '</div></section>'+
+  '<section class="sec" style="padding-top:0"><div class="wrap"><div class="head"><h2>Vans in stock now</h2><a class="more" href="#/cars?cat=Vans">See all vans</a></div><div class="cars">'+vans.map(card).join("")+'</div></div></section>'+cta();
+};
+
+P.sell=function(){
+  return head("Sell or trade in","Sell your car","Tell us about your car or van and we'll reply with an offer, usually the same day.")+
+  '<section class="sec"><div class="wrap two" style="align-items:start">'+
+   '<form class="form" id="sellForm" novalidate><h2>Get an offer</h2><p>Fill this in and it opens WhatsApp with your details ready to send.</p><div class="g2">'+
+    '<div class="f"><label for="s1">Make</label><input id="s1" placeholder="e.g. Toyota"></div>'+
+    '<div class="f"><label for="s2">Model</label><input id="s2" placeholder="e.g. Hiace"></div>'+
+    '<div class="f"><label for="s3">Year</label><input id="s3" inputmode="numeric" placeholder="2020"></div>'+
+    '<div class="f"><label for="s4">Kilometres</label><input id="s4" inputmode="numeric" placeholder="150,000"></div>'+
+    '<div class="f"><label for="s5">Specs</label><select id="s5"><option>GCC</option><option>Other</option></select></div>'+
+    '<div class="f"><label for="s6">I want to</label><select id="s6"><option>Sell it</option><option>Trade it in</option></select></div>'+
+    '<div class="f full"><label for="s7">Your name</label><input id="s7" autocomplete="name"></div>'+
+    '<div class="f full"><label for="s8">Condition and extras</label><textarea id="s8" placeholder="Accidents, service history, chiller box, tyres…"></textarea></div>'+
+   '</div><button class="btn btn-tag" type="submit">'+ICO.wa+'Send for an offer</button><p class="msg" id="sm" role="status"></p></form>'+
+   '<div><h2>Why sell to Al Nabeel</h2><ul class="ticks"><li>Free valuation, no obligation</li><li>We buy vans, pickups and everyday cars</li><li>Transfer paperwork handled at Tasjeel next door</li><li>Trade in and drive away in another vehicle the same day</li></ul>'+
+   '<div class="pic ph" style="border-radius:18px;overflow:hidden;aspect-ratio:4/3">'+img(D("10/27/516c747b8b69438dac6e329cfc539809-.jpg",true),"Toyota Hiace at Al Nabeel Used Cars")+'</div></div>'+
+  '</div></section>';
+};
+
+P.contact=function(){
+  return head("Find us","Find us","Showroom 304, Phase 2, Souq Al Haraj, Al Ruqa Al Hamra, Sharjah.")+
+  '<section class="sec"><div class="wrap contact"><div>'+
+   '<div class="lines">'+
+    '<a href="tel:'+PHONE+'"><span class="ic">'+ICO.phone+'</span><span><small>Call</small><b>+971 55 855 4411</b></span></a>'+
+    '<a href="'+wa("Hello Al Nabeel")+'" target="_blank" rel="noopener"><span class="ic">'+ICO.wa+'</span><span><small>WhatsApp</small><b>Message us any time</b></span></a>'+
+    '<a href="https://www.google.com/maps/search/?api=1&query=Al%20Nabeel%20Used%20Cars%20Exhb&query_place_id=ChIJY8cCa-lZXz4RLOZG2Ies8O0" target="_blank" rel="noopener"><span class="ic">'+ICO.pin+'</span><span><small>Address</small><b>Showroom 304, Phase 2, Souq Al Haraj, Sharjah</b></span></a>'+
+   '</div><div class="hours" id="hours"></div></div>'+
+   '<div class="findus">'+img(SIGN+"=w1400-k-no","Al Nabeel sign at Entrance A-304")+'<div class="in"><h3>Look for the teal sign</h3><ol><li>Take Sheikh Mohammed Bin Zayed Road (E311) to Souq Al Haraj, behind Tasjeel Village.</li><li>Head to Phase 2.</li><li>Find Entrance A-304 under the Al Nabeel sign.</li></ol>'+
+    '<div class="hero-ctas"><a class="btn btn-tag" href="https://www.google.com/maps/search/?api=1&query=Al%20Nabeel%20Used%20Cars%20Exhb&query_place_id=ChIJY8cCa-lZXz4RLOZG2Ies8O0" target="_blank" rel="noopener">Directions in Google Maps</a><a class="btn btn-ghost" href="https://waze.com/ul?ll=25.3499055,55.4838852&navigate=yes" target="_blank" rel="noopener">Open in Waze</a></div></div></div>'+
+  '</div></section>';
+};
+
+/* hours, UAE time */
+var H={0:[[540,780],[960,1260]],1:[[540,780],[960,1260]],2:[[540,780],[960,1260]],3:[[540,780],[960,1260]],4:[[540,780],[960,1260]],5:[[960,1260]],6:[[540,780],[960,1260]]};
+var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var now=new Date(),uae=new Date(now.getTime()+now.getTimezoneOffset()*60000+4*3600000),today=uae.getDay(),mins=uae.getHours()*60+uae.getMinutes();
+var fmt=function(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+(mm<10?"0":"")+mm:"")+" "+ap;};
+(function(){
+  var sl=H[today],cur=sl.filter(function(s){return mins>=s[0]&&mins<s[1];})[0],next=sl.filter(function(s){return mins<s[0];})[0];
+  var t=document.getElementById("openTxt");
+  if(cur){document.getElementById("dot").classList.add("on");t.textContent="Open now until "+fmt(cur[1])+", Showroom 304, Souq Al Haraj";}
+  else if(next){t.textContent="Opens again at "+fmt(next[0])+" today, Showroom 304, Souq Al Haraj";}
+  else{var nd=(today+1)%7;t.textContent="Closed now. Opens tomorrow at "+fmt(H[nd][0][0]);}
+})();
+function hoursHTML(){return [1,2,3,4,5,6,0].map(function(d){return '<div'+(d===today?' class="today"':'')+'><span>'+DAYS[d]+(d===today?' (today)':'')+'</span><span>'+H[d].map(function(s){return fmt(s[0])+'–'+fmt(s[1]);}).join(", ")+'</span></div>';}).join("");}
+
+/* page behaviour */
+function initCars(q){
+  var $=function(i){return document.getElementById(i);},cat=q.cat||"All";
+  if(q.min!=null&&q.max!=null){var v=q.min+"-"+q.max;for(var i=0;i<$("ib").options.length;i++){if($("ib").options[i].value===v)$("ib").selectedIndex=i;}}
+  function draw(){
+    var s=$("iq").value.trim().toLowerCase(),b=$("ib").value.split("-").map(Number),so=$("is").value;
+    var L=CARS.filter(function(c){return (cat==="All"||c.cat===cat)&&c.price>=b[0]&&c.price<b[1]&&(!s||name(c).toLowerCase().indexOf(s)>=0);});
+    L.sort(function(a,b2){return so==="low"?a.price-b2.price:so==="high"?b2.price-a.price:so==="new"?b2.year-a.year:a.km-b2.km;});
+    $("count").textContent=L.length+(L.length===1?" vehicle":" vehicles");
+    $("grid").innerHTML=L.length?L.map(card).join(""):'<div class="empty"><b>Nothing matches that search right now</b><p>Our stock changes every week. Tell us what you need and we\'ll call you when it arrives.</p><a class="btn btn-wa" href="'+wa("Hello Al Nabeel, I\'m looking for: ")+'" target="_blank" rel="noopener">'+ICO.wa+'Tell us what you need</a></div>';
+  }
+  document.querySelectorAll("#seg button").forEach(function(b){b.addEventListener("click",function(){cat=b.dataset.k;document.querySelectorAll("#seg button").forEach(function(x){x.setAttribute("aria-pressed",x===b);});draw();});});
+  $("iq").addEventListener("input",draw);$("ib").addEventListener("change",draw);$("is").addEventListener("change",draw);draw();
+}
+function initCar(id){
+  var c=CARS.filter(function(x){return x.id===id;})[0];if(!c)return;
+  var m=document.getElementById("mainImg");
+  document.querySelectorAll("#thumbs button").forEach(function(b){b.addEventListener("click",function(){m.src=b.dataset.src;document.querySelectorAll("#thumbs button").forEach(function(x){x.setAttribute("aria-pressed",x===b);});});});
+  var dp=document.getElementById("dp"),yr=document.getElementById("yr");
+  function calc(){var d=+dp.value,y=+yr.value,loan=c.price*(1-d/100),tot=loan*(1+.04*y);document.getElementById("dpv").textContent=d+"% (AED "+n(Math.round(c.price*d/100))+")";document.getElementById("mo").textContent="AED "+n(Math.round(tot/(y*12)))+" / month";}
+  dp.addEventListener("input",calc);yr.addEventListener("change",calc);calc();
+}
+var v=function(i){return (document.getElementById(i)||{value:""}).value.trim();};
+function initSell(){
+  document.getElementById("sellForm").addEventListener("submit",function(e){e.preventDefault();var m=document.getElementById("sm");
+    if(!v("s1")||!v("s2")){m.className="msg err";m.textContent="Add the make and model so we can value it.";document.getElementById(v("s1")?"s2":"s1").focus();return;}
+    window.open(wa("Hello Al Nabeel, I'd like an offer for my vehicle.\n\nVehicle: "+v("s3")+" "+v("s1")+" "+v("s2")+"\nKilometres: "+v("s4")+"\nSpecs: "+v("s5")+"\nI want to: "+v("s6")+(v("s7")?"\nName: "+v("s7"):"")+(v("s8")?"\n\n"+v("s8"):"")),"_blank","noopener");
+    m.className="msg";m.textContent="WhatsApp opened with your details. Press send to reach us.";});
+}
+
+/* router */
+function parse(){var h=location.hash.replace(/^#\/?/,""),p=h.split("?"),path=p[0].split("/"),q={};(p[1]||"").split("&").forEach(function(kv){if(!kv)return;var a=kv.split("=");q[a[0]]=decodeURIComponent(a[1]||"");});return {r:path[0]||"home",id:path[1],q:q};}
+var T={home:"Vans, Pickups & Everyday Cars in Sharjah",cars:"Cars & vans",business:"Vans for businesses",sell:"Sell your car",contact:"Find us"};
+function render(){
+  var x=parse();if(!P[x.r])x.r="home";
+  document.getElementById("app").innerHTML=P[x.r](x.q,x.id);
+  document.querySelectorAll("#menu a").forEach(function(a){var on=a.dataset.r===x.r||(x.r==="car"&&a.dataset.r==="cars");if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  var c=x.r==="car"?CARS.filter(function(k){return k.id===x.id;})[0]:null;
+  document.title="Al Nabeel Used Cars | "+(c?name(c):T[x.r]);
+  if(x.r==="cars")initCars(x.q);
+  if(x.r==="car")initCar(x.id);
+  if(x.r==="sell")initSell();
+  if(x.r==="contact")document.getElementById("hours").innerHTML=hoursHTML();
+  document.getElementById("nav").classList.remove("open");document.getElementById("burger").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",render);
+document.getElementById("burger").addEventListener("click",function(){var o=document.getElementById("nav").classList.toggle("open");this.setAttribute("aria-expanded",o);});
+document.getElementById("yr").textContent=uae.getFullYear();
+render();
+})();
+</script>
+</body>
+</html>
